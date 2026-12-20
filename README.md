@@ -1,23 +1,13 @@
 # Tailwind CSS
 
-Practical exercises exploring utility-first styling, responsive design, and rapid interface prototyping with Tailwind CSS.
-
-## Learning Module
-
-| Folder | Topic | Concepts |
-|---|---|---|
-| `ch1_intro/` | Introduction & utility classes | Tailwind setup, layout, spacing, typography, and color utilities |
-
-The `ch1_intro/` folder contains these exercises:
+A small set of hands-on Tailwind CSS exercises. The current examples are in `ch1_intro/`:
 
 - `index.html`
 - `portfolio.html`
 - `project_based.html`
 
-## Viewing the Examples
+They are useful for trying out utility classes and seeing how spacing, typography, colors, and layout come together in a page.
 
-1. Open the `ch1_intro/` folder.
-2. Open any of the HTML files in a browser.
-3. If you are editing the examples, VS Code **Live Server** can provide automatic browser reloads.
+## Open an example
 
-This repository is a focused starting point for practicing Tailwind's utility-class workflow in real page layouts.
+Go into `ch1_intro/` and open any of the HTML files in your browser. If you're editing them, VS Code Live Server can make it easier to see each change straight away.
